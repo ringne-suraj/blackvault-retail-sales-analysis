@@ -1,14 +1,11 @@
 # blackvault-retail-sales-analysis
-End-to-end retail sales analysis using SQL and Power BI, covering data quality, business performance, customer, product, regional and shipping analysis.
-
+End-to-end retail profitability and sales business analysis using SQL and Power BI—covering data quality, margin drivers, customer segments, regional performance, and shipping operations.
 
 ## 📌 Project Overview
 
-BlackVault is an end-to-end retail sales analytics project built to transform raw transactional data into meaningful business insights.
+**BlackVault** is an end-to-end retail business & profitability analysis case study designed to support management decision-making around revenue growth, margin leakage, and operational efficiency.
 
-The project follows a complete analytics workflow — from data quality assessment and cleaning to SQL-based business analysis and interactive Power BI reporting.
-
-The analysis focuses on understanding sales performance, profitability, product and regional performance, customer behavior, time-based trends, and shipping-related patterns.
+The project follows a structured analytical lifecycle — from requirement & data quality assessment to SQL business analysis and executive Power BI reporting.
 
 
 ## 🎯 Business Problem
@@ -189,11 +186,10 @@ Based on the analysis, the business can:
 - Business Insights & Recommendations
 
 
-
 ## 👤 Author
 
-**Suraj Ringne**
+**Suraj Ringne**  
+Business Analyst (BFSI) | SQL • Power BI • Advanced Excel | MBA (Finance)  
 
-Aspiring Data Analyst | Excel | SQL | Power BI
+[LinkedIn](https://www.linkedin.com/in/suraj-ringne-b9b518267)
 
-[LinkedIn] (https://www.linkedin.com/in/suraj-ringne-b9b518267)
